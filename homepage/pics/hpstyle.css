@@ -1,0 +1,42 @@
+.bg{
+    margin:0;
+    height: 100vh;
+    background-color: #0C1014;
+}
+.vline{
+    width: 2px;
+    height: 100vh;
+}
+.tlogo{
+    position: absolute;
+    height: 70px;
+    width: 140px;
+    top:3%;
+    left:1%;
+}
+
+.llogo{
+    position: absolute;
+    height: 560px;
+    width: 200px;
+    top:15%;
+    left:1%;
+}
+
+.suc{
+    position: absolute;
+    color: white;
+    top: 40%;
+    left:60%;
+    height: 400px;
+    width: 400px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.psb{
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    top: 10%;
+    left: 20%;
+}
